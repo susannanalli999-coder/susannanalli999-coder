@@ -33,12 +33,15 @@
 - **Web Development Projects**
   - Exploring frontend development using HTML, CSS and JavaScript.
 
+
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=susannanalli&show_icons=true&hide_border=true&theme=default" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=susannanalli&layout=compact&hide_border=true&theme=default" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=susannanalli999-coder&show_icons=true&hide_border=true&theme=default" height="160"/>
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=susannanalli999-coder&layout=compact&hide_border=true&theme=default" height="160"/>
 </p>
+
 
 ### 🤝 Connect With Me
 
